@@ -21,7 +21,7 @@ The work is organized in rooms, each with its own job. Not every environment tak
 - **Commercial room (planned).** A full team of its own, for bringing a finished product to people. It starts only after the work has passed an independent check.
 - **Learning and awareness room (learning in trial, awareness planned).** Lessons from earlier jobs are read before a new one starts, and results are recorded when it ends. We cannot show yet that this makes the work better. The next part is meant to notice what changed inside the system and around it, such as a new version of a model, and to say which earlier checks need to be done again.
 
-The independent judge we are building is not one of these rooms. It is meant to stand outside them.
+The independent judge we are building is not one of these rooms. It is meant to stand outside them, and it is not an AI model. It is a program that applies fixed rules to the evidence of a finished job. AI models helped write and test it, and it can still have mistakes. Before it signs a pass, it also requires signed approvals from two reviewers at different companies. They can hold a pass back, but they cannot replace the evidence.
 
 ## How the agents work together
 
@@ -65,7 +65,7 @@ The chain still needs help. Each job is prepared in advance, some checks around 
 
 We add a line here when something is proven, together with what it does not prove.
 
-**28 December 2026. The judge passed the hidden test it had failed.** A model from another company wrote 108 test cases for our independent judge and sealed them, so the model building the judge never saw them. An earlier version got 106 right on 27 December and accepted two faulty receipts, the signed records that say a job passed. The builder was told how many it had missed, but not which ones. After the fixes, a new version got all 108 right on the same sealed cases.
+**28 December 2026. The judge passed the hidden test it had failed.** A model from another company wrote 108 test cases for our independent judge and sealed them, so the AI model writing the judge's code never saw them. An earlier version got 106 right on 27 December and accepted two faulty receipts, the signed records that say a job passed. The builder was told how many it had missed, but not which ones. After the fixes, a new version got all 108 right on the same sealed cases.
 
 *What this does not prove:* the check did not cover a full installation or the judge's web page. It left four low-severity findings open, and a reviewer from a second company rated the same version a partial pass. The judge is still in our lab and does not rule on real work yet.
 
@@ -109,7 +109,7 @@ Net.It.AI is in private development, and we use it to build itself.
 |---|---|
 | **Working** | The research room and the development room. Building with one company's model and checking with another's, in both directions. Choosing which model fills each of those roles. Agents passing work to each other inside a job, with open disagreements kept in the conclusion. One request carried through the whole chain to a pull request. Approval by a person before building and before the merge. So far, only on internal questions and small changes to our own code. |
 | **In trial** | Hidden tests, the check on each requirement before work starts, and learning from earlier jobs. |
-| **Still being built** | An independent judge that rules on whether the finished work passed. It exists only in our lab and is not connected yet. |
+| **Still being built** | An independent judge that rules on whether the finished work passed. It is a program with fixed rules, not an AI model. It exists only in our lab and is not connected yet. |
 | **Planned** | Recommending a model for each role from measured results, more models and environments, the commercial room, the awareness part, and the full path from an idea to a released product. |
 
 There is nothing to download yet, and we are not taking customers yet. When that changes, you will see it here.
