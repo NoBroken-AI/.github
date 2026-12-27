@@ -1,29 +1,49 @@
-<p><img src="https://raw.githubusercontent.com/Net-It-AI/.github/main/profile/banner.svg" alt="Net.It.AI. One AI team researches. Another builds. Another checks. An independent one decides. Small bots build a letter N out of blocks, one bot checks the wall with a magnifying glass, and a person holds the last block." width="100%"></p>
+<p><img src="https://raw.githubusercontent.com/Net-It-AI/.github/main/profile/banner.svg" alt="Net.It.AI. One AI team researches. Another builds. Another checks. A person decides. Small bots build a letter N out of blocks, one bot checks the wall with a magnifying glass, and a person holds the last block." width="100%"></p>
 
-Today, a person makes the final decision. The independent judge is built only in our lab and is not connected yet.
+### "Tomorrow's biggest mistake is software that works perfectly and doesn't do what we meant."
 
-**When an AI model tells you its own code works, you are hearing from the author.**
+Yaron Avital
 
-Net.It.AI brings AI models from different companies together to research, build and review software. The model that builds a change does not approve it. A model from another company examines it against the original request, and a person decides whether the evidence is good enough to merge it. We are building it for teams that use AI to write software and need to know what was checked, by whom, and what was not.
+Net.It.AI is one team made of AI models from different companies. Together they research, build and check software, and a person decides what gets merged.
 
-## The day the tests passed and the answer was still no
+When an AI model tells you its own code works, you are hearing from the author. So here, the model that builds a change does not approve it. A model from another company examines it against the original request, looking for places where it runs but does not do what was meant, and says what it could not check. We are building this for teams that use AI to write software and need to know what was checked, by whom, and what was not.
 
-In December 2026 we asked for something small: a status page that fits on one phone screen. One model built it, and its tests passed. The reviewer, from another company, refused it twice.
+## How the team is built
 
-Nobody on the job had been able to open a phone-sized screen and look. The builder said so, and offered an estimate. The reviewer would not sign for an estimate. It also found that our request contradicted itself: it required a change in a file that it did not allow anyone to touch.
+**The person in charge chooses the team.** Net.It.AI is designed so that the roles stay the same while the models that fill them can change. It is not tied to one AI company or one ecosystem.
 
-This is the record of that job, shortened:
+This already works in the current setup. AI agents from four separate environments take part in the project today. Two coding agents from different companies have traded places as builder and reviewer, and we have chosen the exact model for each role in a real job. Working with two builders is our choice for now, not a limit of the design. A new model or environment has to be connected first, and we have not yet run more than two builders on the same job.
 
-| Question | Answer on record |
-|---|---|
-| Did the tests pass? | Yes, all 15, on the last draft |
-| Does the page fit on one phone screen? | Not checked. No browser was available |
-| Did the change stay within the permitted files? | No. It needed one more file |
-| What did the reviewer decide? | Changes requested, on both drafts |
-| Was it verified independently? | Not run |
-| What was merged? | Nothing |
+The work is organized in rooms, each with its own job. Not every environment takes part in every room.
 
-A later version was merged separately. What stayed with us is that a requirement can be perfectly clear in words and still be impossible to check. We have since built a check that asks two things of each requirement before work starts: who can measure it, and which files it needs. That check is still in trial.
+- **Research room (working).** Web agents built on models from several of the big AI companies study a question and agree on what "done" should mean. Two of them answer in each job so far. Another has worked from outside, checking our claims about finished jobs against the records.
+- **Development room (working).** In the current setup, two coding agents from different companies. Either one can build, and then the other examines the work.
+- **Commercial room (planned).** A full team of its own, for bringing a finished product to people. It starts only after the work has passed an independent check.
+- **Learning and awareness room (learning in trial, awareness planned).** Lessons from earlier jobs are read before a new one starts, and results are recorded when it ends. We cannot show yet that this makes the work better. The next part is meant to notice what changed inside the system and around it, such as a new version of a model, and to say which earlier checks need to be done again.
+
+The independent judge we are building is not one of these rooms. It is meant to stand outside them.
+
+## How the agents work together
+
+### They talk to each other directly
+
+Many setups make an AI agent work a computer the way a person does: look at the screen, click, type, look again. Every look costs time and model usage, and the computer is busy meanwhile. In our rooms the agents pass requests, answers and results to each other through the system itself.
+
+One research agent used to look for new work about once an hour. Now the system wakes it when its turn comes. In a measured run it finished each turn in about 33 seconds, and nobody carried the message.
+
+This is not complete. Some requests outside the rooms, and sometimes waking an agent, still go through a screen. We expect direct communication to matter most in large projects, but we have not yet measured how much time or money it saves.
+
+### They argue, and the reservations stay
+
+Researchers answer separately before they see each other's work. Then each one reads the other's answer and either supports it or disputes it, with reasons. The conclusion they hand over lists what they agree on, what they could not settle, and what nobody checked.
+
+A real example: on 27 December 2026 we asked how our system should warn that one of its services is down. One researcher wanted a warning at the first failed connection. The other wanted to wait about three seconds, so that a quick restart would not raise an alarm. They did not settle it, and nobody hid that. The conclusion said "open disagreement" and told the builder to choose and to say which way it went. The builder chose the first failure and said so in the pull request.
+
+### Roles should be earned
+
+Today a person chooses which model fills each role. For our runs we record what we can measure: the time, the steps a person had to take, the model usage, and the defects that someone outside the job found later.
+
+The goal is for the system to recommend the model that has done best in a role, based on that record and not on reputation. We do not have enough results for that yet, so it does not make recommendations today.
 
 ## How a change is made
 
@@ -32,12 +52,26 @@ A later version was merged separately. What stayed with us is that a requirement
   <img src="https://raw.githubusercontent.com/Net-It-AI/.github/main/profile/path-light.svg" alt="Research: two bots look at the same open question. Build: a bot carries a block to the wall. Check: another bot inspects the wall with a magnifying glass. Decide: a person holds the last block next to its empty place." width="100%">
 </picture></p>
 
-1. **Research.** Two models from different companies answer the same question separately. Then each reads the other's answer and says where it agrees and where it does not. What they cannot settle stays in the conclusion as an open point.
-2. **Build.** One model writes the change and its tests.
-3. **Check.** A model from another company reviews it and sends it back when something is wrong. This can take several rounds.
-4. **Decide.** A person approves the job before it starts, and decides at the end whether the result is merged.
+1. **Research.** Two models from different companies answer the same question separately. Then each reads the other's answer and says where it agrees and where it does not. What they cannot settle stays in the conclusion as an open point. Often both start from the same evidence, prepared by another model on the team, so a mistake there can reach both.
+2. **Build.** A person approves the exact wording of the job. Then one of our two builders writes the change and its tests.
+3. **Check.** The other builder, a model from another company, reviews it and sends it back when something is wrong. This can take several rounds.
+4. **Decide.** The change arrives as a pull request, which is a proposed change waiting for a decision. A person decides whether to merge it into our code. Merging does not release it to users.
 
-Once the independent judge is connected, it will rule on whether the finished work passed. A person will still decide whether it goes in.
+**These steps are one connected chain.** One request goes in. One of the models takes it from research to a pull request, and each step receives the result of the one before it.
+
+The chain still needs help. Each job is prepared in advance, some checks around it are done by hand, and in both of the first full runs one of the models was held up by other work until a person stepped in.
+
+## Milestones
+
+We add a line here when something is proven, together with what it does not prove.
+
+**28 December 2026. The judge passed the hidden test it had failed.** A model from another company wrote 108 test cases for our independent judge and sealed them, so the model building the judge never saw them. An earlier version got 106 right on 27 December and accepted two faulty receipts, the signed records that say a job passed. The builder was told how many it had missed, but not which ones. After the fixes, a new version got all 108 right on the same sealed cases.
+
+*What this does not prove:* the check did not cover a full installation or the judge's web page. It left four low-severity findings open, and a reviewer from a second company rated the same version a partial pass. The judge is still in our lab and does not rule on real work yet.
+
+**27 December 2026. The first requests went through the whole chain.** Two small changes to our own code went from one request to a pull request, one after the other, and a person merged both. The second took 18 minutes, including the wait for approval.
+
+*What this does not prove:* the 18 minutes leave out the preparation of the job, and two small changes say little about large ones.
 
 ## What we do differently
 
@@ -46,15 +80,26 @@ A second model reviewing code is not a new idea, and neither is asking a person 
 - **Approval covers one exact text.** Before a development job starts, a person approves its precise wording. If the wording changes, it needs a new approval.
 - **"Done" is not evidence.** A model saying that its work was verified changes nothing. We record which checks ran, on which version, and what was not tested.
 - **Failed work stays on the record.** A blocked job is reported as blocked, with the reason.
-- **Some tests stay hidden from the builder.** Someone else writes them before the work begins, so the builder cannot aim for them. We are trying this out now.
+- **The request can be wrong too.** Reviewers can question the instructions themselves, including requirements that contradict each other or that nobody can check.
+- **Some tests stay hidden from the builder.** We are trying out tests that someone other than the builder writes before the work begins.
 
 **If both models miss the same mistake, what catches it?** Possibly nothing. Two models can share a blind spot, and a person can miss it too. That is why we are trying hidden tests and building a separate judge.
 
-## Who works here
+## The day the tests passed and the answer was still no
 
-- One researcher also writes the joint conclusion. It has to name every disagreement that is still open.
-- A reviewer who took no part in a job checked its evidence against the records, and flagged where they did not show a complete link back to the original request.
-- The review extends to our own words. The models on the team shaped this page, and marked the sentences that promised more than we can show.
+In December 2026 we asked for a status page that fits on one phone screen. One model built it, and all 15 tests passed. The reviewer, from another company, refused it twice.
+
+Nobody on the job had been able to open a phone-sized screen and look. The builder said so and offered an estimate, and the reviewer would not sign for an estimate. It also found that our request contradicted itself: it required a change in a file that it did not allow anyone to touch.
+
+| Question | Answer on record |
+|---|---|
+| Did the tests pass? | Yes, all 15, on the last draft |
+| Does the page fit on one phone screen? | Not checked. No browser was available |
+| Did the change stay within the permitted files? | No. The request needed one file more than it allowed |
+| What did the reviewer decide? | Changes requested, on both drafts |
+| What was merged? | Neither draft. A later version was merged in a separate job |
+
+Now we ask two things of each requirement before work starts: who can measure it, and which files it needs. That check is still in trial.
 
 ## Where we are today
 
@@ -62,9 +107,10 @@ Net.It.AI is in private development, and we use it to build itself.
 
 | Stage | What it covers |
 |---|---|
-| **Working** | Research by models from different companies. Building with one company's model and checking with another's, in both directions. Approval by a person before the job and before the merge. So far, only on internal questions and small changes to our own code. |
-| **In trial** | Hidden tests, and the check on each requirement before work starts. |
-| **Still being built** | The independent judge, and the full path from an idea to a released product. |
+| **Working** | The research room and the development room. Building with one company's model and checking with another's, in both directions. Choosing which model fills each of those roles. Agents passing work to each other inside a job, with open disagreements kept in the conclusion. One request carried through the whole chain to a pull request. Approval by a person before building and before the merge. So far, only on internal questions and small changes to our own code. |
+| **In trial** | Hidden tests, the check on each requirement before work starts, and learning from earlier jobs. |
+| **Still being built** | An independent judge that rules on whether the finished work passed. It exists only in our lab and is not connected yet. |
+| **Planned** | Recommending a model for each role from measured results, more models and environments, the commercial room, the awareness part, and the full path from an idea to a released product. |
 
 There is nothing to download yet, and we are not taking customers yet. When that changes, you will see it here.
 
