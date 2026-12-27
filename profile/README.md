@@ -1,10 +1,10 @@
-<p><img src="https://raw.githubusercontent.com/Net-It-AI/.github/main/profile/banner.svg" alt="Net.It.AI. One AI team researches. Another builds. Another checks. A person decides. Small bots build a letter N out of blocks, one bot checks the wall with a magnifying glass, and a person holds the last block." width="100%"></p>
+<p><img src="https://raw.githubusercontent.com/Net-It-AI/.github/main/profile/banner.svg" alt="Net.It.AI. One AI team researches. Another builds. Another checks. Independent software verifies. A person decides. Small bots build a letter N out of blocks, one bot checks the wall with a magnifying glass, and a person holds the last block." width="100%"></p>
 
 ### "Tomorrow's biggest mistake is software that works perfectly and doesn't do what we meant."
 
 Yaron Avital
 
-Net.It.AI is one team made of AI models from different companies. Together they research, build and check software, and a person decides what gets merged.
+Net.It.AI is one team made of AI models from different companies. Together they research, build and check software, and a person decides what gets merged. The banner shows the whole design: its independent software is still in our lab and is not connected yet.
 
 When an AI model tells you its own code works, you are hearing from the author. So here, the model that builds a change does not approve it. A model from another company examines it against the original request, looking for places where it runs but does not do what was meant, and says what it could not check. We are building this for teams that use AI to write software and need to know what was checked, by whom, and what was not.
 
@@ -21,7 +21,7 @@ The work is organized in rooms, each with its own job. Not every environment tak
 - **Commercial room (planned).** A full team of its own, for bringing a finished product to people. It starts only after the work has passed an independent check.
 - **Learning and awareness room (learning in trial, awareness planned).** Lessons from earlier jobs are read before a new one starts, and results are recorded when it ends. We cannot show yet that this makes the work better. The next part is meant to notice what changed inside the system and around it, such as a new version of a model, and to say which earlier checks need to be done again.
 
-The independent judge we are building is not one of these rooms. It is meant to stand outside them, and it is not an AI model. It is a program that applies fixed rules to the evidence of a finished job. AI models helped write and test it, and it can still have mistakes. Before it signs a pass, it also requires signed approvals from two reviewers at different companies. They can hold a pass back, but they cannot replace the evidence.
+The independent software in the banner is a judge we are still building. It is not one of these rooms. It is meant to stand outside them, and it is not an AI model. It is a program that applies fixed rules to the evidence of a finished job. AI models helped write and test it, and it can still have mistakes. Before it signs a pass, it also requires signed approvals from two reviewers at different companies. They can hold a pass back, but they cannot replace the evidence.
 
 ## How the agents work together
 
