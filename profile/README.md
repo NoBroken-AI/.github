@@ -33,11 +33,13 @@ One research agent used to look for new work about once an hour. Now the system 
 
 This is not complete. Some requests outside the rooms, and sometimes waking an agent, still go through a screen. We expect direct communication to matter most in large projects, but we have not yet measured how much time or money it saves.
 
-### They argue, and the reservations stay
+### When our AIs disagree, you get to know
+
+An AI tool can give you one confident answer and never mention the doubt. Ours tells you where the researchers were split and what was chosen.
 
 Researchers answer separately before they see each other's work. Then each one reads the other's answer and either supports it or disputes it, with reasons. The conclusion they hand over lists what they agree on, what they could not settle, and what nobody checked.
 
-A real example: on 27 December 2026 we asked how our system should warn that one of its services is down. One researcher wanted a warning at the first failed connection. The other wanted to wait about three seconds, so that a quick restart would not raise an alarm. They did not settle it, and nobody hid that. The conclusion said "open disagreement" and told the builder to choose and to say which way it went. The builder chose the first failure and said so in the pull request.
+A real example, from 27 December 2026: when should our system warn that one of its services is down? One researcher said at the first failed connection. The other said after about three seconds, so that a quick restart would not raise a false alarm. The conclusion kept this as an open disagreement and left the choice to the builder. The builder chose the first failure and said so in the pull request, before a person decided whether to merge it.
 
 ### Roles should be earned
 
