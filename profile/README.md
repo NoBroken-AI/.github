@@ -51,13 +51,14 @@ The goal is for the system to recommend the model that has done best in a role, 
 
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Net-It-AI/.github/main/profile/path-dark.svg">
-  <img src="https://raw.githubusercontent.com/Net-It-AI/.github/main/profile/path-light.svg" alt="Research: two bots look at the same open question. Build: two different bots at the same wall, one carries a block and the other steadies the stack. Check: another bot inspects the wall with a magnifying glass. Decide: a person holds the last block next to its empty place." width="100%">
+  <img src="https://raw.githubusercontent.com/Net-It-AI/.github/main/profile/path-light.svg" alt="Intent: a person at a computer, with the outline of something not built yet on the screen. Research: two bots look at the same open question. Build: two different bots at the same wall, one carries a block and the other steadies the stack. Check: another bot inspects the wall with a magnifying glass. Decide: the same person holds the last block next to its empty place." width="100%">
 </picture></p>
 
-1. **Research.** Two models from different companies answer the same question separately. Then each reads the other's answer and says where it agrees and where it does not. What they cannot settle stays in the conclusion as an open point. Often both start from the same evidence, prepared by another model on the team, so a mistake there can reach both.
-2. **Build.** A person approves the exact wording of the job. Then one of our two builders writes the change and its tests.
-3. **Check.** The other builder, a model from another company, reviews it and sends it back when something is wrong. This can take several rounds.
-4. **Decide.** The change arrives as a pull request, which is a proposed change waiting for a decision. A person decides whether to merge it into our code. Merging does not release it to users.
+1. **Intent.** It starts with a person: what you want to build, or the goal you want the system to pursue. Every step after this works toward that goal, and a person still approves the build and the merge.
+2. **Research.** Two models from different companies answer the same question separately. Then each reads the other's answer and says where it agrees and where it does not. What they cannot settle stays in the conclusion as an open point. Often both start from the same evidence, prepared by another model on the team, so a mistake there can reach both.
+3. **Build.** A person approves the exact wording of the job. Then one of our two builders writes the change and its tests.
+4. **Check.** The other builder, a model from another company, reviews it and sends it back when something is wrong. This can take several rounds.
+5. **Decide.** The change arrives as a pull request, which is a proposed change waiting for a decision. A person decides whether to merge it into our code. Merging does not release it to users.
 
 **These steps are one connected chain.** One request goes in. One of the models takes it from research to a pull request, and each step receives the result of the one before it.
 
