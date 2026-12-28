@@ -67,6 +67,14 @@ The chain still needs help. Each job is prepared in advance, some checks around 
 
 We add a line here when something is proven, together with what it does not prove.
 
+**28 December 2026. We ran the same small job twice, by hand and through the chain.** The job was to let our usage meter compare two versions of the system. In the first run, an AI model stood in for a person and passed the work from step to step, in four messages. In the second, one message started the chain and the work moved between the steps without further messages. The request, the starting code and the models that built and reviewed were the same. A person approved each job before the build. Both results passed all 72 test cases that were hidden from the builder, and a person merged the chain's version.
+
+*What this does not prove:* that the chain uses less. By our own rule the answer was "unknown", because part of the model usage could not be divided between the two runs, so we claim no saving. We did not measure a person's time. It was one small job, going second may have helped the chain, and merging its version does not mean that it was better.
+
+**28 December 2026. A background run reached a pull request, but its last check needed help.** In earlier runs, the model that manages the chain worked in an open app window. This time the research, the build and the review ran without one. A person approved the exact job before the build. The last step, a reading by a third model, stopped because our tool did not accept the form of its answer. We repaired the tool, ran that step from the app window, and typed a line to wake the third model. A person has since merged the change.
+
+*What this does not prove:* that the chain can finish by itself, or that the last check was independent. The third model had taken part in the research. It reported no defects, but it read the change in three parts, never as a whole. Our independent judge, still in the lab, did not rule on it.
+
 **28 December 2026. The judge passed the hidden test it had failed.** A model from another company wrote 108 test cases for our independent judge and sealed them, so the AI model writing the judge's code never saw them. An earlier version got 106 right on 27 December and accepted two faulty receipts, the signed records that say a job passed. The builder was told how many it had missed, but not which ones. After the fixes, a new version got all 108 right on the same sealed cases.
 
 *What this does not prove:* the check did not cover a full installation or the judge's web page. It left four low-severity findings open, and a reviewer from a second company rated the same version a partial pass. The judge is still in our lab and does not rule on real work yet.
