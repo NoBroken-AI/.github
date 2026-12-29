@@ -127,4 +127,4 @@ There is nothing to download yet, and we are not taking customers yet. When that
 
 ## Talk to us
 
-If you work on the same problem, or want to know when we open up, write to [netit@genesis-verifier.com](mailto:netit@genesis-verifier.com).
+If you work on the same problem, or want to know when we open up, write to [hello@nobrokenai.com](mailto:hello@nobrokenai.com).
