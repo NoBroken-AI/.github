@@ -4,7 +4,7 @@
 
 Yaron Avital
 
-NoBroken AI is one team made of AI models from different companies. Together they research, build and check software, and a person decides what gets merged. The banner shows the whole design: its independent software is still in our lab and is not connected yet.
+NoBroken AI is one team made of AI models from different companies. Together they research, build and check software, and a person decides what goes live. The banner shows the whole design: its independent software is still in our lab and is not connected yet.
 
 When an AI model tells you its own code works, you are hearing from the author. So here, the model that builds a change does not approve it. A model from another company examines it against the original request, looking for places where it runs but does not do what was meant, and says what it could not check. We are building this for teams that use AI to write software and need to know what was checked, by whom, and what was not.
 
@@ -54,11 +54,11 @@ The goal is for the system to recommend the model that has done best in a role, 
   <img src="https://raw.githubusercontent.com/NoBroken-AI/.github/main/profile/path-light.svg" alt="Intent: a person at a computer, with the outline of something not built yet on the screen. Research: two bots look at the same open question. Build: two different bots at the same wall, one carries a block and the other steadies the stack. Check: another bot inspects the wall with a magnifying glass. Decide: the same person holds the last block next to its empty place." width="100%">
 </picture></p>
 
-1. **Intent.** It starts with a person: what you want to build, or the goal you want the system to pursue. Every step after this works toward that goal, and a person still approves the build and the merge.
+1. **Intent.** It starts with a person: what you want to build, or the goal you want the system to pursue. Every step after this works toward that goal, and a person still approves the build and decides what goes live.
 2. **Research.** Two models from different companies answer the same question separately. Then each reads the other's answer and says where it agrees and where it does not. What they cannot settle stays in the conclusion as an open point. Often both start from the same evidence, prepared by another model on the team, so a mistake there can reach both.
 3. **Build.** A person approves the exact wording of the job. Then one of our two builders writes the change and its tests.
 4. **Check.** The other builder, a model from another company, reviews it and sends it back when something is wrong. This can take several rounds.
-5. **Decide.** The change arrives as a pull request, which is a proposed change waiting for a decision. A person decides whether to merge it into our code. Merging does not release it to users.
+5. **Decide.** The change arrives as a pull request, which is a proposed change. Since 28 December 2026 it is merged into our code without asking a person each time, once someone who did not build it has checked it and asks for no change, and all automatic checks have passed. A person set these conditions and can withdraw them. Merging does not release anything: a person decides what goes live.
 
 **These steps are one connected chain.** One request goes in. One of the models takes it from research to a pull request, and each step receives the result of the one before it.
 
@@ -118,7 +118,7 @@ NoBroken AI is in private development, and we use it to build itself.
 
 | Stage | What it covers |
 |---|---|
-| **Working** | The research room and the development room. Building with one company's model and checking with another's, in both directions. Choosing which model fills each of those roles. Agents passing work to each other inside a job, with open disagreements kept in the conclusion. One request carried through the whole chain to a pull request. Approval by a person before building and before the merge. So far, only on internal questions and small changes to our own code. |
+| **Working** | The research room and the development room. Building with one company's model and checking with another's, in both directions. Choosing which model fills each of those roles. Agents passing work to each other inside a job, with open disagreements kept in the conclusion. One request carried through the whole chain to a pull request. Approval by a person before building and before anything goes live, with merges in between on conditions that a person set. So far, only on internal questions and small changes to our own code. |
 | **In trial** | Hidden tests, the check on each requirement before work starts, and learning from earlier jobs. |
 | **Still being built** | An independent judge that rules on whether the finished work passed. It is a program with fixed rules, not an AI model. It exists only in our lab and is not connected yet. |
 | **Planned** | Recommending a model for each role from measured results, more models and environments, the commercial room, the awareness part, and the full path from an idea to a released product. |
