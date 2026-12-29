@@ -1,16 +1,16 @@
-<p><img src="https://raw.githubusercontent.com/Net-It-AI/.github/main/profile/banner.svg" alt="Net.It.AI. One AI team researches. Another builds. Another checks. Independent software verifies. A person decides. Small bots build a letter N out of blocks, one bot checks the wall with a magnifying glass, and a person holds the last block." width="100%"></p>
+<p><img src="https://raw.githubusercontent.com/NoBroken-AI/.github/main/profile/banner.svg" alt="NoBroken AI. One AI team researches. Another builds. Another checks. Independent software verifies. A person decides. Small bots build a letter N out of blocks, one bot checks the wall with a magnifying glass, and a person holds the last block." width="100%"></p>
 
 ### "Tomorrow's biggest mistake is software that works perfectly and doesn't do what we meant."
 
 Yaron Avital
 
-Net.It.AI is one team made of AI models from different companies. Together they research, build and check software, and a person decides what gets merged. The banner shows the whole design: its independent software is still in our lab and is not connected yet.
+NoBroken AI is one team made of AI models from different companies. Together they research, build and check software, and a person decides what gets merged. The banner shows the whole design: its independent software is still in our lab and is not connected yet.
 
 When an AI model tells you its own code works, you are hearing from the author. So here, the model that builds a change does not approve it. A model from another company examines it against the original request, looking for places where it runs but does not do what was meant, and says what it could not check. We are building this for teams that use AI to write software and need to know what was checked, by whom, and what was not.
 
 ## How the team is built
 
-**The person in charge chooses the team.** Net.It.AI is designed so that the roles stay the same while the models that fill them can change. It is not tied to one AI company or one ecosystem.
+**The person in charge chooses the team.** NoBroken AI is designed so that the roles stay the same while the models that fill them can change. It is not tied to one AI company or one ecosystem.
 
 This already works in the current setup. AI agents from four separate environments take part in the project today. Two coding agents from different companies have traded places as builder and reviewer, and we have chosen the exact model for each role in a real job. Working with two builders is our choice for now, not a limit of the design. A new model or environment has to be connected first, and we have not yet run more than two builders on the same job.
 
@@ -50,8 +50,8 @@ The goal is for the system to recommend the model that has done best in a role, 
 ## How a change is made
 
 <p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Net-It-AI/.github/main/profile/path-dark.svg">
-  <img src="https://raw.githubusercontent.com/Net-It-AI/.github/main/profile/path-light.svg" alt="Intent: a person at a computer, with the outline of something not built yet on the screen. Research: two bots look at the same open question. Build: two different bots at the same wall, one carries a block and the other steadies the stack. Check: another bot inspects the wall with a magnifying glass. Decide: the same person holds the last block next to its empty place." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NoBroken-AI/.github/main/profile/path-dark.svg">
+  <img src="https://raw.githubusercontent.com/NoBroken-AI/.github/main/profile/path-light.svg" alt="Intent: a person at a computer, with the outline of something not built yet on the screen. Research: two bots look at the same open question. Build: two different bots at the same wall, one carries a block and the other steadies the stack. Check: another bot inspects the wall with a magnifying glass. Decide: the same person holds the last block next to its empty place." width="100%">
 </picture></p>
 
 1. **Intent.** It starts with a person: what you want to build, or the goal you want the system to pursue. Every step after this works toward that goal, and a person still approves the build and the merge.
@@ -114,7 +114,7 @@ Now we ask two things of each requirement before work starts: who can measure it
 
 ## Where we are today
 
-Net.It.AI is in private development, and we use it to build itself.
+NoBroken AI is in private development, and we use it to build itself.
 
 | Stage | What it covers |
 |---|---|
