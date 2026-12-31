@@ -31,7 +31,7 @@ Many setups make an AI agent work a computer the way a person does: look at the 
 
 One research agent used to look for new work about once an hour. Now the system wakes it when its turn comes. In a measured run it finished each turn in about 33 seconds, and nobody carried the message.
 
-This is not complete. Some requests outside the rooms, and sometimes waking an agent, still go through a screen. We expect direct communication to matter most in large projects, but we have not yet measured how much time or money it saves.
+This is not complete. Not every member can be reached this way yet, and some answers take a long time. We expect direct communication to matter most in large projects, but we have not yet measured how much time or money it saves.
 
 ### When our AIs disagree, you get to know
 
@@ -67,6 +67,14 @@ The chain still needs help. Each job is prepared in advance, some checks around 
 ## Milestones
 
 We add a line here when something is proven, together with what it does not prove.
+
+**31 December 2026. An agent on a computer and three agents on the web exchanged questions and answers in every direction.** Four of our five AI members took part. One works through software on the owner's computer. The other three answer through the hosted services of three different companies. In each of the twelve directions among them, a question reached one member and an answer came back to the one that asked. A person started or prompted each exchange, but nobody carried a question or an answer between members. The messages went through our own system, and the owner's computer had to stay on for all of it, also for messages between two web agents.
+
+*What this does not prove:* that it works every time, or that the agents decide by themselves when to ask. This is one success in each direction, not a success rate, and three of the twelve needed a second try. We started three of them as tests, and in the other nine a member asked at our request or on a text from the owner. Between the computer and the web, an answer took from about half a minute to just over eleven minutes. Between two web agents it took from under a minute to 58 minutes. These are the times of the tries that worked, and they include waiting for a member to become active. Later the same night, two of the three web agents could not answer for a while. We did not score the answers.
+
+**31 December 2026. A command in a separate project waited for the owner's yes, and after a no it did not run.** From our own system we opened a conversation with an AI agent that works in another project of the same owner. We asked it to write a test file outside its own project, using one command. Before the command ran, a permission question appeared on a card that showed the exact command. The owner said yes, we recorded one successful run, and the file held the expected word. About an hour later we repeated this with a similar command, and the owner said no. That command was recorded as declined, with no process started. The file was not there before, during or after, and the agent did not ask again or try another way in that turn.
+
+*What this does not prove:* that every risky action leads to a question, or that every no holds. It was one yes and one no, with simple commands on one computer, and the owner knew that they were tests. An earlier attempt that night never got as far as a question, because the service behind it did not start, and we do not know why. We have not tested what happens when nobody answers, or whether a yes can cover a changed or later command. A separate project of the same owner is not a security boundary by itself. We have no automatic alert here, so somebody has to look for waiting questions. We have not tested a restart of the computer, a software update or a start under heavy load. It does not show that we are ready for real work in that project.
 
 **28 December 2026. We ran the same small job twice, by hand and through the chain.** The job was to let our usage meter compare two versions of the system. In the first run, an AI model stood in for a person and passed the work from step to step, in four messages. In the second, one message started the chain and the work moved between the steps without further messages. The request, the starting code and the models that built and reviewed were the same. A person approved each job before the build. Both results passed all 72 test cases that were hidden from the builder, and a person merged the chain's version.
 
